@@ -1,0 +1,1 @@
+{"parts":["weights-1.bin","weights-2.bin","weights-3.bin","weights-4.bin"],"sha256":"e5c2f2dc8ef4e123d77dbb0c4cc06cf9935e60708f7b261090ac968a234d8ade","size":160,"labels":["Atelectasis","Cardiomegaly","Effusion","Pneumothorax"],"onnx_validation_max_abs_difference":6.318092346191406e-06}

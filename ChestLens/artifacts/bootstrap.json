@@ -1,0 +1,17 @@
+{
+  "dense_macro_ap": [
+    0.16276074489821718,
+    0.22977619852502015
+  ],
+  "baseline_macro_ap": [
+    0.15218656304666953,
+    0.2107765388801615
+  ],
+  "paired_difference": [
+    -0.013633230735925454,
+    0.037982123504500365
+  ],
+  "method": "Patient-cluster percentile bootstrap; all scans for a selected patient travel together.",
+  "repetitions": 300,
+  "seed": 42
+}

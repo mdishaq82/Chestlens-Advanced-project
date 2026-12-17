@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/raw/
+data/*.npy
+artifacts/*.tmp
+frontend/node_modules/
+frontend/dist/
+.env
+*.log
+.DS_Store

@@ -1,0 +1,427 @@
+{
+  "dataset": "NIH ChestX-ray14",
+  "labels": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Pneumothorax"
+  ],
+  "image_size": 160,
+  "seed": 42,
+  "batch_size": 40,
+  "epochs": 3,
+  "selected_epoch": 1,
+  "device": "cpu",
+  "torch": "2.8.0+cpu",
+  "cohort": {
+    "image_size": 160,
+    "labels": [
+      "Atelectasis",
+      "Cardiomegaly",
+      "Effusion",
+      "Pneumothorax"
+    ],
+    "duplicate_pixel_arrays_removed": 2,
+    "splits": {
+      "train": {
+        "images": 6638,
+        "patients": 2142,
+        "positive": {
+          "Atelectasis": 624,
+          "Cardiomegaly": 103,
+          "Effusion": 608,
+          "Pneumothorax": 240
+        },
+        "views": {
+          "PA": 4395,
+          "AP": 2243
+        }
+      },
+      "validation": {
+        "images": 1472,
+        "patients": 469,
+        "positive": {
+          "Atelectasis": 148,
+          "Cardiomegaly": 18,
+          "Effusion": 107,
+          "Pneumothorax": 44
+        },
+        "views": {
+          "PA": 1019,
+          "AP": 453
+        }
+      },
+      "test": {
+        "images": 2559,
+        "patients": 128,
+        "positive": {
+          "Atelectasis": 346,
+          "Cardiomegaly": 73,
+          "Effusion": 503,
+          "Pneumothorax": 217
+        },
+        "views": {
+          "AP": 1653,
+          "PA": 906
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5087342998661094,
+      "validation_macro_ap": 0.1545176065167249
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.35519457832270623,
+      "validation_macro_ap": 0.15078225866008754
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.20833426651088327,
+      "validation_macro_ap": 0.14801193441036517
+    }
+  ],
+  "selection": "Highest validation macro average precision; per-label threshold maximizes validation F1.",
+  "dense": {
+    "findings": {
+      "Atelectasis": {
+        "tp": 198,
+        "fp": 848,
+        "tn": 1365,
+        "fn": 148,
+        "threshold": 0.3488093912601471,
+        "positives": 346,
+        "precision": 0.18929254302103252,
+        "recall": 0.5722543352601156,
+        "specificity": 0.6168097605061004,
+        "accuracy": 0.6107854630715123,
+        "f1": 0.28448275862068967,
+        "auroc": 0.6359178161625079,
+        "ap": 0.2049753502071084
+      },
+      "Cardiomegaly": {
+        "tp": 42,
+        "fp": 708,
+        "tn": 1778,
+        "fn": 31,
+        "threshold": 0.17574480175971985,
+        "positives": 73,
+        "precision": 0.056,
+        "recall": 0.5753424657534246,
+        "specificity": 0.7152051488334674,
+        "accuracy": 0.7112153184837827,
+        "f1": 0.10206561360874848,
+        "auroc": 0.706735802686827,
+        "ap": 0.06913693579541567
+      },
+      "Effusion": {
+        "tp": 278,
+        "fp": 548,
+        "tn": 1508,
+        "fn": 225,
+        "threshold": 0.5602167844772339,
+        "positives": 503,
+        "precision": 0.3365617433414044,
+        "recall": 0.5526838966202783,
+        "specificity": 0.7334630350194552,
+        "accuracy": 0.6979288784681517,
+        "f1": 0.418359668924003,
+        "auroc": 0.7131984358440795,
+        "ap": 0.3485605116647821
+      },
+      "Pneumothorax": {
+        "tp": 59,
+        "fp": 356,
+        "tn": 1986,
+        "fn": 158,
+        "threshold": 0.31842780113220215,
+        "positives": 217,
+        "precision": 0.14216867469879518,
+        "recall": 0.271889400921659,
+        "specificity": 0.8479931682322801,
+        "accuracy": 0.7991402891754592,
+        "f1": 0.18670886075949367,
+        "auroc": 0.6468495555022098,
+        "ap": 0.138346590639315
+      }
+    },
+    "macro_ap": 0.19025484707665527,
+    "macro_auroc": 0.675675402548906
+  },
+  "baseline": {
+    "findings": {
+      "Atelectasis": {
+        "tp": 138,
+        "fp": 636,
+        "tn": 1577,
+        "fn": 208,
+        "threshold": 0.1509634863021712,
+        "positives": 346,
+        "precision": 0.17829457364341086,
+        "recall": 0.3988439306358382,
+        "specificity": 0.7126073203795752,
+        "accuracy": 0.6701836654943337,
+        "f1": 0.24642857142857144,
+        "auroc": 0.5740004544872783,
+        "ap": 0.18677628975778565
+      },
+      "Cardiomegaly": {
+        "tp": 2,
+        "fp": 14,
+        "tn": 2472,
+        "fn": 71,
+        "threshold": 0.19359348669357762,
+        "positives": 73,
+        "precision": 0.125,
+        "recall": 0.0273972602739726,
+        "specificity": 0.9943684633950121,
+        "accuracy": 0.9667838999609223,
+        "f1": 0.0449438202247191,
+        "auroc": 0.7314550524030461,
+        "ap": 0.073974809016838
+      },
+      "Effusion": {
+        "tp": 354,
+        "fp": 1000,
+        "tn": 1056,
+        "fn": 149,
+        "threshold": 0.11191553425017019,
+        "positives": 503,
+        "precision": 0.2614475627769572,
+        "recall": 0.7037773359840954,
+        "specificity": 0.5136186770428015,
+        "accuracy": 0.5509964830011723,
+        "f1": 0.38126009693053314,
+        "auroc": 0.6592874658662808,
+        "ap": 0.3130776576340244
+      },
+      "Pneumothorax": {
+        "tp": 22,
+        "fp": 110,
+        "tn": 2232,
+        "fn": 195,
+        "threshold": 0.15693294775307048,
+        "positives": 217,
+        "precision": 0.16666666666666666,
+        "recall": 0.10138248847926268,
+        "specificity": 0.9530315969257045,
+        "accuracy": 0.8808128175068386,
+        "f1": 0.12607449856733524,
+        "auroc": 0.6431857445879097,
+        "ap": 0.14436556875168743
+      }
+    },
+    "macro_ap": 0.1795485812900839,
+    "macro_auroc": 0.6519821793361287
+  },
+  "views": {
+    "AP": {
+      "n": 1653,
+      "performance": {
+        "findings": {
+          "Atelectasis": {
+            "tp": 140,
+            "fp": 640,
+            "tn": 800,
+            "fn": 73,
+            "threshold": 0.3488093912601471,
+            "positives": 213,
+            "precision": 0.1794871794871795,
+            "recall": 0.6572769953051644,
+            "specificity": 0.5555555555555556,
+            "accuracy": 0.5686630369026013,
+            "f1": 0.28197381671701915,
+            "auroc": 0.6497848200312988,
+            "ap": 0.210892881322612
+          },
+          "Cardiomegaly": {
+            "tp": 23,
+            "fp": 536,
+            "tn": 1075,
+            "fn": 19,
+            "threshold": 0.17574480175971985,
+            "positives": 42,
+            "precision": 0.04114490161001789,
+            "recall": 0.5476190476190477,
+            "specificity": 0.6672873991309746,
+            "accuracy": 0.6642468239564429,
+            "f1": 0.07653910149750416,
+            "auroc": 0.6647896899293547,
+            "ap": 0.05774970655413666
+          },
+          "Effusion": {
+            "tp": 173,
+            "fp": 425,
+            "tn": 923,
+            "fn": 132,
+            "threshold": 0.5602167844772339,
+            "positives": 305,
+            "precision": 0.28929765886287623,
+            "recall": 0.5672131147540984,
+            "specificity": 0.6847181008902077,
+            "accuracy": 0.663036902601331,
+            "f1": 0.3831672203765227,
+            "auroc": 0.6915892396750498,
+            "ap": 0.3037509991232327
+          },
+          "Pneumothorax": {
+            "tp": 18,
+            "fp": 162,
+            "tn": 1367,
+            "fn": 106,
+            "threshold": 0.31842780113220215,
+            "positives": 124,
+            "precision": 0.1,
+            "recall": 0.14516129032258066,
+            "specificity": 0.8940483976455199,
+            "accuracy": 0.837870538415003,
+            "f1": 0.11842105263157894,
+            "auroc": 0.6069326357096141,
+            "ap": 0.10237619471862613
+          }
+        },
+        "macro_ap": 0.1686924454296519,
+        "macro_auroc": 0.6532740963363295
+      }
+    },
+    "PA": {
+      "n": 906,
+      "performance": {
+        "findings": {
+          "Atelectasis": {
+            "tp": 58,
+            "fp": 208,
+            "tn": 565,
+            "fn": 75,
+            "threshold": 0.3488093912601471,
+            "positives": 133,
+            "precision": 0.21804511278195488,
+            "recall": 0.43609022556390975,
+            "specificity": 0.7309184993531694,
+            "accuracy": 0.6876379690949227,
+            "f1": 0.2907268170426065,
+            "auroc": 0.6448170879981323,
+            "ap": 0.2153239012009741
+          },
+          "Cardiomegaly": {
+            "tp": 19,
+            "fp": 172,
+            "tn": 703,
+            "fn": 12,
+            "threshold": 0.17574480175971985,
+            "positives": 31,
+            "precision": 0.09947643979057591,
+            "recall": 0.6129032258064516,
+            "specificity": 0.8034285714285714,
+            "accuracy": 0.7969094922737306,
+            "f1": 0.17117117117117117,
+            "auroc": 0.7866912442396313,
+            "ap": 0.1248660334156034
+          },
+          "Effusion": {
+            "tp": 105,
+            "fp": 123,
+            "tn": 585,
+            "fn": 93,
+            "threshold": 0.5602167844772339,
+            "positives": 198,
+            "precision": 0.4605263157894737,
+            "recall": 0.5303030303030303,
+            "specificity": 0.826271186440678,
+            "accuracy": 0.7615894039735099,
+            "f1": 0.49295774647887325,
+            "auroc": 0.762269588540775,
+            "ap": 0.4382784127500237
+          },
+          "Pneumothorax": {
+            "tp": 41,
+            "fp": 194,
+            "tn": 619,
+            "fn": 52,
+            "threshold": 0.31842780113220215,
+            "positives": 93,
+            "precision": 0.17446808510638298,
+            "recall": 0.44086021505376344,
+            "specificity": 0.7613776137761378,
+            "accuracy": 0.7284768211920529,
+            "f1": 0.25,
+            "auroc": 0.6805671282519278,
+            "ap": 0.1822223641947852
+          }
+        },
+        "macro_ap": 0.2401726778903466,
+        "macro_auroc": 0.7185862622576166
+      }
+    }
+  },
+  "training_and_evaluation_seconds": 201.4,
+  "accuracy_operating_point": {
+    "selection": "Maximize per-finding accuracy on validation data. Break ties using higher validation recall.",
+    "evaluation": "Untouched held-out test patients",
+    "findings": {
+      "Atelectasis": {
+        "threshold": 0.7137792110443115,
+        "validation_accuracy": 0.9001358695652174,
+        "validation_recall": 0.013513513513513514,
+        "test_accuracy": 0.864400156311059,
+        "test_precision": 0.0,
+        "test_recall": 0.0,
+        "test_specificity": 0.9995481247175779,
+        "tp": 0,
+        "fp": 1,
+        "tn": 2212,
+        "fn": 346,
+        "positives": 346
+      },
+      "Cardiomegaly": {
+        "threshold": 1.0,
+        "validation_accuracy": 0.9877717391304348,
+        "validation_recall": 0.0,
+        "test_accuracy": 0.971473231731145,
+        "test_precision": 0.0,
+        "test_recall": 0.0,
+        "test_specificity": 1.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2486,
+        "fn": 73,
+        "positives": 73
+      },
+      "Effusion": {
+        "threshold": 0.7253971695899963,
+        "validation_accuracy": 0.9279891304347826,
+        "validation_recall": 0.102803738317757,
+        "test_accuracy": 0.788589292692458,
+        "test_precision": 0.4030612244897959,
+        "test_recall": 0.15705765407554673,
+        "test_specificity": 0.9430933852140078,
+        "tp": 79,
+        "fp": 117,
+        "tn": 1939,
+        "fn": 424,
+        "positives": 503
+      },
+      "Pneumothorax": {
+        "threshold": 1.0,
+        "validation_accuracy": 0.970108695652174,
+        "validation_recall": 0.0,
+        "test_accuracy": 0.915201250488472,
+        "test_precision": 0.0,
+        "test_recall": 0.0,
+        "test_specificity": 1.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2342,
+        "fn": 217,
+        "positives": 217
+      }
+    },
+    "macro_test_accuracy": 0.8849159828057834,
+    "macro_test_recall": 0.03926441351888668,
+    "macro_test_precision": 0.10076530612244898,
+    "macro_test_specificity": 0.9856603774828965
+  }
+}

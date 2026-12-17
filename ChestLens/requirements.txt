@@ -1,0 +1,5 @@
+# Install the CPU PyTorch pair separately using the official CPU index (see setup).
+numpy==2.2.6
+pillow>=11.3,<14
+fastapi>=0.116,<0.150
+uvicorn>=0.35,<0.55

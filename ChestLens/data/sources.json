@@ -1,0 +1,22 @@
+{
+  "dataset": "timm/nih-chest-xray-14",
+  "revision": "c1bf579641b3256b4d49924436984b82bee5834d",
+  "files": {
+    "test-00004-of-00010.parquet": {
+      "bytes": 478460135,
+      "sha256": "66757216f60357bf8ac5366d5817b73162db2e7eaf30dbf326b44a36cb239c7c"
+    },
+    "train-00002-of-00032.parquet": {
+      "bytes": 507956454,
+      "sha256": "979e9469bd5ea052cd7062277c876f8409075343f275dfaf872b6fe8a3a4a5d6"
+    },
+    "train-00016-of-00032.parquet": {
+      "bytes": 525266887,
+      "sha256": "b967df35e491727ce8393994032559fe6012eb30b5ea5ea5c2da74a4a1c807a3"
+    },
+    "train-00029-of-00032.parquet": {
+      "bytes": 565993137,
+      "sha256": "3f839e443bb99392cc723c02a0db9f454296f9bef7527f6b7c595128da7a85a5"
+    }
+  }
+}

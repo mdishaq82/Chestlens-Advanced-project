@@ -1,0 +1,54 @@
+{
+  "image_size": 160,
+  "labels": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Pneumothorax"
+  ],
+  "duplicate_pixel_arrays_removed": 2,
+  "splits": {
+    "train": {
+      "images": 6638,
+      "patients": 2142,
+      "positive": {
+        "Atelectasis": 624,
+        "Cardiomegaly": 103,
+        "Effusion": 608,
+        "Pneumothorax": 240
+      },
+      "views": {
+        "PA": 4395,
+        "AP": 2243
+      }
+    },
+    "validation": {
+      "images": 1472,
+      "patients": 469,
+      "positive": {
+        "Atelectasis": 148,
+        "Cardiomegaly": 18,
+        "Effusion": 107,
+        "Pneumothorax": 44
+      },
+      "views": {
+        "PA": 1019,
+        "AP": 453
+      }
+    },
+    "test": {
+      "images": 2559,
+      "patients": 128,
+      "positive": {
+        "Atelectasis": 346,
+        "Cardiomegaly": 73,
+        "Effusion": 503,
+        "Pneumothorax": 217
+      },
+      "views": {
+        "AP": 1653,
+        "PA": 906
+      }
+    }
+  }
+}
